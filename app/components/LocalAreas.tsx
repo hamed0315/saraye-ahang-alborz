@@ -39,9 +39,9 @@ const areas = [
     href: '/komp-tark-etiyad/karaj/',
   },
   {
-    title: 'شهریار، ملارد و استان تهران',
-    desc: 'پذیرش از غرب تهران و شهریار؛ برای هماهنگی اعزام و پذیرش تماس بگیرید.',
-    href: '/komp-tark-etiyad/jadeh-makhsoos/',
+    title: 'قلعه حسن خان، شهریار و ملارد',
+    desc: 'پذیرش از قلعه حسن خان، شهریار و غرب تهران؛ برای هماهنگی اعزام و پذیرش تماس بگیرید.',
+    href: '/komp-tark-etiyad/qaleh-hasan-khan/',
   },
 ];
 
