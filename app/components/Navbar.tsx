@@ -62,7 +62,7 @@ export default function Navbar() {
             <span dir="ltr">{site.phone}</span>
           </a>
           <a
-            href="#contact"
+            href="/#contact"
             className="shrink-0 whitespace-nowrap rounded-full bg-gradient-to-l from-teal-600 to-teal-500 px-4 py-2.5 text-xs font-bold text-white shadow-soft transition hover:-translate-y-0.5 hover:shadow-lifted xl:px-5 xl:text-sm"
           >
             مشاوره محرمانه رایگان
@@ -99,7 +99,7 @@ export default function Navbar() {
                 </a>
               ))}
               <a
-                href="#contact"
+                href="/#contact"
                 onClick={() => setOpen(false)}
                 className="mt-2 rounded-2xl bg-teal-600 px-4 py-3.5 text-center text-[15px] font-bold text-white"
               >

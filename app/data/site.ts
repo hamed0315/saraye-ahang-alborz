@@ -11,12 +11,12 @@ export const site = {
 };
 
 export const navLinks = [
-  { href: '#about', label: 'درباره ما' },
-  { href: '#programs', label: 'برنامه‌های درمانی' },
-  { href: '#facilities', label: 'چرا ما' },
-  { href: '#stories', label: 'داستان موفقیت' },
-  { href: '#faq', label: 'سوالات متداول' },
-  { href: '#contact', label: 'تماس با ما' },
+  { href: '/#about', label: 'درباره ما' },
+  { href: '/#programs', label: 'برنامه‌های درمانی' },
+  { href: '/#facilities', label: 'چرا ما' },
+  { href: '/#stories', label: 'داستان موفقیت' },
+  { href: '/#faq', label: 'سوالات متداول' },
+  { href: '/#contact', label: 'تماس با ما' },
 ];
 
 export const trustBadges = [

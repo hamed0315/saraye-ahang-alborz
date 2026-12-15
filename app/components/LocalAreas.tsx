@@ -1,38 +1,47 @@
 
+import Link from 'next/link';
 import { MapPin, Navigation } from 'lucide-react';
 
 const areas = [
   {
     title: 'گرمدره و پلیکان (موقعیت مرکز)',
     desc: 'دسترسی مستقیم از بزرگراه شهید لشگری (جاده مخصوص کرج)، مناسب ساکنان گرمدره و غرب کرج.',
+    href: '/komp-tark-etiyad/garmdareh/',
   },
   {
     title: 'فردیس و شهرک‌های آن',
     desc: 'فاصله کوتاه از فردیس (فاز ۱ تا ۱۱، شهرک ناز و بلوار امام) تا مرکز؛ پذیرش ۲۴ ساعته.',
+    href: '/komp-tark-etiyad/fardis/',
   },
   {
     title: 'شهر قدس، وردآورد و اندیشه',
     desc: 'مسیر سریع از شهر قدس و وردآورد از طریق جاده مخصوص؛ هماهنگی پذیرش در همان روز.',
+    href: '/komp-tark-etiyad/shahre-qods/',
   },
   {
     title: 'کلاک، خرم‌دشت، ارم و چمران',
     desc: 'پوشش کامل مناطق کلاک و چمران کرج برای مشاوره و پذیرش ویژه آقایان.',
+    href: '/komp-tark-etiyad/karaj/',
   },
   {
     title: 'جاده مخصوص کرج و شهید لشگری',
     desc: 'موقعیت مرکز در نزدیکی بزرگراه شهید لشگری، مناسب مراجعان کرج، البرز و غرب تهران.',
+    href: '/komp-tark-etiyad/jadeh-makhsoos/',
   },
   {
     title: 'مهرشهر، عظیمیه، باغستان و گوهردشت',
     desc: 'پذیرش مراجعان از تمام محلات کرج با حفظ کامل محرمانگی و امکان مشاوره تلفنی.',
+    href: '/komp-tark-etiyad/karaj/',
   },
   {
     title: 'محمدشهر، ماهدشت و کمال‌شهر',
     desc: 'هماهنگی پذیرش از جنوب و غرب کرج با مشاوره اولیه محرمانه.',
+    href: '/komp-tark-etiyad/karaj/',
   },
   {
     title: 'شهریار، ملارد و استان تهران',
     desc: 'پذیرش از غرب تهران و شهریار؛ برای هماهنگی اعزام و پذیرش تماس بگیرید.',
+    href: '/komp-tark-etiyad/jadeh-makhsoos/',
   },
 ];
 
@@ -57,16 +66,20 @@ export default function LocalAreas() {
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {areas.map((area) => (
-            <div
+            <Link
               key={area.title}
-              className="rounded-2xl border border-[#1F4D3A]/10 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+              href={area.href}
+              className="group rounded-2xl border border-[#1F4D3A]/10 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-[#2F7A5E]/30 hover:shadow-md"
             >
               <div className="mb-3 flex h-9 w-9 items-center justify-center rounded-xl bg-[#EEF6F1] text-[#2F7A5E]">
                 <MapPin className="h-4 w-4" />
               </div>
               <h3 className="text-sm font-bold leading-6 text-[#123D2E]">{area.title}</h3>
               <p className="mt-2 text-xs leading-6 text-[#5B7267]">{area.desc}</p>
-            </div>
+              <span className="mt-3 inline-block text-[11px] font-bold text-[#2F7A5E] opacity-0 transition group-hover:opacity-100">
+                مشاهده صفحه اختصاصی ←
+              </span>
+            </Link>
           ))}
         </div>
 

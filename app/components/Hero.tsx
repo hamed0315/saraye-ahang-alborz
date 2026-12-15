@@ -53,7 +53,7 @@ export default function Hero() {
           className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row"
         >
           <a
-            href="#contact"
+            href="/#contact"
             className="inline-flex w-full items-center justify-center rounded-full bg-[#2F7A5E] px-7 py-3.5 text-sm font-bold text-white shadow-lg shadow-[#2F7A5E]/20 transition hover:bg-[#25644D] sm:w-auto"
           >
             درخواست مشاوره محرمانه
