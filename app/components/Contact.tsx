@@ -172,7 +172,7 @@ export default function Contact() {
                         type="tel"
                         dir="ltr"
                         required
-                        placeholder="0912 345 6789"
+                        placeholder="09120302246"
                         className={`${inputClass} text-left`}
                       />
                     </div>

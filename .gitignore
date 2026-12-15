@@ -26,3 +26,8 @@ dist-ssr
 tsconfig.tsbuildinfo
 .env*
 
+
+.next/
+out/
+tsconfig.tsbuildinfo
+.env*
