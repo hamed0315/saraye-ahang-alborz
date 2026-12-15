@@ -1,119 +1,92 @@
+
 'use client';
 
 import { motion } from 'motion/react';
-import { ChevronDown, HeartPulse, PhoneCall, ShieldCheck, Sparkles } from 'lucide-react';
-import { heroImage, site, trustBadges } from '@/app/data/site';
-import { fadeUp, staggerParent, viewportOnce } from '@/app/lib/animations';
+import { Phone, ShieldCheck, HeartHandshake, Users, Clock } from 'lucide-react';
+import { site, trustBadges } from '@/app/data/site';
 
-const badgeIcons = [HeartPulse, Sparkles, ShieldCheck];
+const badgeIcons = [ShieldCheck, Users, Clock, HeartHandshake];
 
 export default function Hero() {
   return (
-    <section id="home" className="relative overflow-hidden pb-20 pt-32 sm:pt-40">
-      <div className="absolute inset-0 -z-10">
-        <img
-          src={heroImage}
-          alt=""
-          className="h-full w-full object-cover object-bottom"
-          loading="eager"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-cream-50/92 via-cream-50/78 to-cream-50" />
-        <div className="absolute inset-0 bg-gradient-to-l from-transparent via-cream-100/40 to-teal-100/50" />
+    <section className="relative overflow-hidden bg-[#F7F5EF] pt-28 pb-20 md:pt-36 md:pb-28">
+      <div className="pointer-events-none absolute inset-0">
+        <div className="absolute -top-40 right-1/4 h-96 w-96 rounded-full bg-[#8FB996]/20 blur-3xl" />
+        <div className="absolute -bottom-40 left-1/4 h-96 w-96 rounded-full bg-[#1F4D3A]/10 blur-3xl" />
       </div>
 
-      <div
-        aria-hidden
-        className="animate-breathe absolute -top-24 left-1/2 -z-10 h-[420px] w-[420px] -translate-x-1/2 rounded-full bg-teal-200/50 blur-3xl"
-      />
-
-      <div className="section-shell">
+      <div className="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
         <motion.div
-          variants={staggerParent}
-          initial="hidden"
-          animate="visible"
-          className="mx-auto max-w-3xl text-center"
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+          className="mx-auto mb-6 inline-flex items-center gap-2 rounded-full border border-[#1F4D3A]/10 bg-white/70 px-4 py-2 text-sm font-medium text-[#1F4D3A] shadow-sm backdrop-blur"
         >
-          <motion.span
-            variants={fadeUp}
-            className="eyebrow mx-auto bg-white/70 backdrop-blur"
-          >
-            <Sparkles className="h-4 w-4 text-teal-600" />
-            شروع دوباره، از همین‌جا ممکن است
-          </motion.span>
+          <HeartHandshake className="h-4 w-4 text-[#8FB996]" />
+          <span>شروع دوباره، از همین‌جا ممکن است</span>
+        </motion.div>
 
-          <motion.h1
-            variants={fadeUp}
-            className="text-balance mt-6 text-4xl font-extrabold leading-[1.25] text-teal-950 sm:text-5xl lg:text-[3.4rem]"
-          >
-            تولدی دوباره؛
-            <span className="bg-gradient-to-l from-teal-700 via-teal-600 to-sage-600 bg-clip-text text-transparent">
-              {' '}
-              زندگی‌ات را پس بگیر
-            </span>
-          </motion.h1>
+        <motion.h1
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.05 }}
+          className="text-balance text-4xl font-extrabold leading-[1.25] tracking-tight text-[#123D2E] md:text-6xl md:leading-[1.2]"
+        >
+          تولدی دوباره؛ <span className="text-[#2F7A5E]">زندگی‌ات را پس بگیر</span>
+        </motion.h1>
 
-          <motion.p
-            variants={fadeUp}
-            className="mx-auto mt-6 max-w-2xl text-lg leading-9 text-teal-900/75"
-          >
-            در {site.name}، با تیمی از پزشکان متخصص و روانشناسان مجرب، در
-            محیطی آرام، امن و کاملاً محرمانه، مسیر ترک اعتیاد و بازگشت به
-            زندگی سالم را هموار می‌کنیم. تو تنها نیستی؛ همین امروز قدم
-            اول را بردار.
-          </motion.p>
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.15 }}
+          className="mx-auto mt-6 max-w-2xl text-base leading-8 text-[#3E5B4F] md:text-lg"
+        >
+          در {site.name}، مرکز تخصصی درمان اعتیاد و بازتوانی ویژه آقایان با مجوز رسمی از سازمان بهزیستی،
+          مسیر بازگشت به زندگی سالم را با برنامه‌های تخصصی، محیطی امن و کاملاً محرمانه آغاز می‌کنید.
+        </motion.p>
 
-          <motion.div
-            variants={fadeUp}
-            className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row"
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.25 }}
+          className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row"
+        >
+          <a
+            href="#contact"
+            className="inline-flex w-full items-center justify-center rounded-full bg-[#2F7A5E] px-7 py-3.5 text-sm font-bold text-white shadow-lg shadow-[#2F7A5E]/20 transition hover:bg-[#25644D] sm:w-auto"
           >
-            <a
-              href="#contact"
-              className="w-full rounded-full bg-gradient-to-l from-teal-600 to-teal-500 px-8 py-4 text-base font-bold text-white shadow-lifted transition hover:-translate-y-0.5 hover:brightness-105 sm:w-auto"
-            >
-              درخواست مشاوره محرمانه
-            </a>
-            <a
-              href={`tel:${site.phoneDial}`}
-              className="flex w-full items-center justify-center gap-2 rounded-full border border-teal-300/80 bg-white/80 px-8 py-4 text-base font-bold text-teal-800 shadow-soft backdrop-blur transition hover:bg-white sm:w-auto"
-            >
-              <PhoneCall className="h-5 w-5" />
-              تماس فوری با درمان
-            </a>
-          </motion.div>
+            درخواست مشاوره محرمانه
+          </a>
+          <a
+            href={`tel:${site.phoneDial}`}
+            className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-[#2F7A5E]/20 bg-white px-7 py-3.5 text-sm font-bold text-[#1F4D3A] shadow-sm transition hover:bg-[#F1F7F3] sm:w-auto"
+          >
+            <Phone className="h-4 w-4" />
+            <span>تماس فوری با پذیرش</span>
+            <span dir="ltr" className="font-sans">{site.phone}</span>
+          </a>
+        </motion.div>
 
-          <motion.ul
-            variants={staggerParent}
-            initial="hidden"
-            animate="visible"
-            className="mx-auto mt-12 flex max-w-2xl flex-wrap items-center justify-center gap-3"
-          >
-            {trustBadges.map((badge, i) => {
-              const Icon = badgeIcons[i % badgeIcons.length];
-              return (
-                <motion.li
-                  key={badge}
-                  variants={fadeUp}
-                  className="glass-card flex items-center gap-2 px-5 py-3 text-sm font-semibold text-teal-900"
-                >
-                  <Icon className="h-5 w-5 text-teal-600" />
-                  {badge}
-                </motion.li>
-              );
-            })}
-          </motion.ul>
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.6, delay: 0.35 }}
+          className="mt-10 flex flex-wrap items-center justify-center gap-3"
+        >
+          {trustBadges.map((badge, index) => {
+            const Icon = badgeIcons[index % badgeIcons.length];
+            return (
+              <span
+                key={badge}
+                className="inline-flex items-center gap-2 rounded-full border border-[#1F4D3A]/10 bg-white/80 px-4 py-2 text-xs font-medium text-[#1F4D3A] shadow-sm backdrop-blur md:text-sm"
+              >
+                <Icon className="h-4 w-4 text-[#2F7A5E]" />
+                {badge}
+              </span>
+            );
+          })}
         </motion.div>
       </div>
-
-      <motion.a
-        href="#about"
-        aria-label="رفتن به بخش بعدی"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.4, duration: 0.8 }}
-        className="absolute bottom-2 left-1/2 hidden -translate-x-1/2 text-teal-700/70 sm:block"
-      >
-        <ChevronDown className="h-7 w-7 animate-bounce" />
-      </motion.a>
     </section>
   );
 }
