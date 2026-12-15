@@ -23,16 +23,17 @@ export default function Hero() {
           className="mx-auto mb-6 inline-flex items-center gap-2 rounded-full border border-[#1F4D3A]/10 bg-white/70 px-4 py-2 text-sm font-medium text-[#1F4D3A] shadow-sm backdrop-blur"
         >
           <HeartHandshake className="h-4 w-4 text-[#8FB996]" />
-          <span>شروع دوباره، از همین‌جا ممکن است</span>
+          <span>مرکز تخصصی ویژه آقایان در گرمدره کرج — دارای مجوز رسمی بهزیستی</span>
         </motion.div>
 
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.05 }}
-          className="text-balance text-4xl font-extrabold leading-[1.25] tracking-tight text-[#123D2E] md:text-6xl md:leading-[1.2]"
+          className="text-balance text-3xl font-extrabold leading-[1.35] tracking-tight text-[#123D2E] md:text-5xl md:leading-[1.3]"
         >
-          تولدی دوباره؛ <span className="text-[#2F7A5E]">زندگی‌ات را پس بگیر</span>
+          کمپ ترک اعتیاد آقایان در کرج؛{' '}
+          <span className="text-[#2F7A5E]">تولدی دوباره، زندگی‌ات را پس بگیر</span>
         </motion.h1>
 
         <motion.p
@@ -41,8 +42,8 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.15 }}
           className="mx-auto mt-6 max-w-2xl text-base leading-8 text-[#3E5B4F] md:text-lg"
         >
-          در {site.name}، مرکز تخصصی درمان اعتیاد و بازتوانی ویژه آقایان با مجوز رسمی از سازمان بهزیستی،
-          مسیر بازگشت به زندگی سالم را با برنامه‌های تخصصی، محیطی امن و کاملاً محرمانه آغاز می‌کنید.
+          در {site.name} در گرمدره کرج (نزدیک فردیس، شهر قدس و جاده مخصوص لشگری)، مسیر ترک اعتیاد و بازگشت به
+          زندگی سالم را با برنامه‌های تخصصی، محیطی امن و کاملاً محرمانه آغاز می‌کنید.
         </motion.p>
 
         <motion.div
@@ -63,7 +64,9 @@ export default function Hero() {
           >
             <Phone className="h-4 w-4" />
             <span>تماس فوری با پذیرش</span>
-            <span dir="ltr" className="font-sans">{site.phone}</span>
+            <span dir="ltr" className="font-sans">
+              {site.phone}
+            </span>
           </a>
         </motion.div>
 
